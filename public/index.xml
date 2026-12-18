@@ -2,18 +2,66 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>My digital brain</title>
-    <link>http://localhost:1313/blog/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on My digital brain</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 05 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 05 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Use many different Git accounts automatically</title>
+      <link>http://localhost:1313/posts/2025-07-18-use-many-different-git-accounts-automatically/</link>
+      <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
+      
+      
+      <guid>http://localhost:1313/posts/2025-07-18-use-many-different-git-accounts-automatically/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Edit&lt;/strong&gt; This Article was published in July 2025&lt;br&gt;
+But I had the problem that it was not 100% working to use 2 codeberg accounts, there was always some manual work, when using it.&lt;br&gt;
+This is now completely fixed. Happy me!   I&amp;rsquo;m happy if you can give me feedback via &lt;a href=&#34;@joergi@chaos.social&#34;&gt;Mastodon&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;preparing-the-folder-structure-for-using-new-setup&#34;&gt;Preparing the folder structure for using new setup&lt;/h2&gt;
+&lt;p&gt;At the moment I have different git accounts.&lt;br&gt;
+I have one for Github (work &amp;amp; private), Gitlab and two accounts for Codeberg (private and a even more private one).&lt;br&gt;
+To get this running I had to prepare my folders a little bit. before I only had everything in two folders, private and work, but it all used the same GitHub account.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Java aktuell - Fediverse - Social Media, dezentral und Community-driven</title>
+      <link>http://localhost:1313/posts/2026-05-08-java-aktuell-fediverse-social-media-dezentral-und-community-driven/</link>
+      <pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
+      
+      
+      <guid>http://localhost:1313/posts/2026-05-08-java-aktuell-fediverse-social-media-dezentral-und-community-driven/</guid>
+      <description>&lt;p&gt;My third article for Java aktuell was published in the Java aktuell 1/26 (topic: Java 25).&lt;br&gt;
+It&amp;rsquo;s about &amp;ldquo;Fediverse - Social Media, dezentral und Community-driven&amp;rdquo; (Fediverse - social media, decentral and community-driven).&lt;br&gt;
+It&amp;rsquo;s all in German, so if you don&amp;rsquo;t mind:&lt;br&gt;
+&lt;img src=&#34;http://localhost:1313/img/java_aktuell_fediverse_02_2026.jpg&#34; alt=&#34;auf dem cover (blauer hintergrund) sieht man einen stilisierten laptop umgeben von 10 java maskotchen und einer Tasse Kaffee mit Java logo&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://meine.doag.org/zeitschriften/id.232.java-aktuell-02-26/&#34;&gt;At the moment you can download the article only with a subscription, it will be free on 14th of August&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Java aktuell - Article Trunk-Based Development und Pairing</title>
+      <link>http://localhost:1313/posts/2026-02-13-java-aktuell-trunk-based-development-and-pairing/</link>
+      <pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
+      
+      <atom:updated>Fri, 08 May 2026 00:00:00 +0000</atom:updated>
+      
+      
+      <guid>http://localhost:1313/posts/2026-02-13-java-aktuell-trunk-based-development-and-pairing/</guid>
+      <description>&lt;p&gt;My second article for Java aktuell was published in the Java aktuell 1/26 (topic: Java 25).&lt;br&gt;
+It&amp;rsquo;s about &amp;ldquo;Trunk-Based Development und Pairing&amp;rdquo; (trunk-based development and pairing).&lt;br&gt;
+It&amp;rsquo;s all in German, so if you don&amp;rsquo;t mind:&lt;br&gt;
+&lt;img src=&#34;http://localhost:1313/img/java_aktuell_01_2026.jpg&#34; alt=&#34;Cover der Java Aktuell: zu sehen ist eine Tasse Kaffe, auf der daneben ein Schild mit Java 25 steht. Dahinter ist das Java Logo&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://meine.doag.org/zeitschriften/id.230.java-aktuell-1-26/&#34;&gt;The complete magazine can be downloaded for free on the website&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    
     <item>
       <title>Change GRUB so you start in the terminal</title>
-      <link>http://localhost:1313/blog/posts/2026-01-05-change-grub-so-you-start-in-the-termial/</link>
+      <link>http://localhost:1313/posts/2026-01-05-change-grub-so-you-start-in-the-termial/</link>
       <pubDate>Mon, 05 Jan 2026 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2026-01-05-change-grub-so-you-start-in-the-termial/</guid>
+      <guid>http://localhost:1313/posts/2026-01-05-change-grub-so-you-start-in-the-termial/</guid>
       <description>&lt;h1 id=&#34;problem-copmuter-is-not-starting-at-all-anymore&#34;&gt;Problem: Copmuter is not starting at all anymore&lt;/h1&gt;
 &lt;p&gt;I&amp;rsquo;m using on one of the computer Manjaro Linux.&lt;br&gt;
 Unfortunately it seems I deleted something really important on the last upgrade.&lt;br&gt;
@@ -24,13 +72,13 @@ Also the shortcut for going into termimal mode (CTRL + ALT F3 / F4&amp;hellip;) 
     
     <item>
       <title>Starting a server for mobile HTML testing</title>
-      <link>http://localhost:1313/blog/posts/2025-12-12-starting-a-server-for-mobile-html-testing/</link>
+      <link>http://localhost:1313/posts/2025-12-12-starting-a-server-for-mobile-html-testing/</link>
       <pubDate>Fri, 12 Dec 2025 00:00:00 +0000</pubDate>
       
       <atom:updated>Fri, 19 Dec 2025 00:00:00 +0000</atom:updated>
       
       
-      <guid>http://localhost:1313/blog/posts/2025-12-12-starting-a-server-for-mobile-html-testing/</guid>
+      <guid>http://localhost:1313/posts/2025-12-12-starting-a-server-for-mobile-html-testing/</guid>
       <description>&lt;h1 id=&#34;problem-how-to-test-on-your-mobile-phone&#34;&gt;Problem: how to test on your mobile phone&lt;/h1&gt;
 &lt;p&gt;When I&amp;rsquo;m building a HTML website with responsive design, I want to test the website on my mobile phone.
 So I need to start an easy webserver.&lt;/p&gt;
@@ -43,11 +91,11 @@ So I need to start an easy webserver.&lt;/p&gt;
     
     <item>
       <title>Migrating from GitHub to Codeberg</title>
-      <link>http://localhost:1313/blog/posts/2025-09-20-migrate-from-github-to-codeberg/</link>
+      <link>http://localhost:1313/posts/2025-09-20-migrate-from-github-to-codeberg/</link>
       <pubDate>Sat, 20 Sep 2025 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2025-09-20-migrate-from-github-to-codeberg/</guid>
+      <guid>http://localhost:1313/posts/2025-09-20-migrate-from-github-to-codeberg/</guid>
       <description>&lt;h2 id=&#34;reasons-for-migration&#34;&gt;Reasons for migration&lt;/h2&gt;
 &lt;p&gt;There are many reasons, why many of the open source projects are migrating from GitHub to Codeberg.&lt;br&gt;
 &lt;a href=&#34;https://github.com/copilot/&#34;&gt;GitHub Copilot, the AI from GitHub&lt;/a&gt; which is owned by Microsoft, gives us the following reasons:&lt;/p&gt;
@@ -58,15 +106,15 @@ many projects prefer a community‑run, non‑profit, open infrastructure (Codeb
     
     <item>
       <title>Was ist das Fediverse? - Plastic Bomb Artikel aus #131 02/2025</title>
-      <link>http://localhost:1313/blog/posts/2025-08-30-was-ist-das-fediverse_plastic-bomb/</link>
+      <link>http://localhost:1313/posts/2025-08-30-was-ist-das-fediverse_plastic-bomb/</link>
       <pubDate>Fri, 29 Aug 2025 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2025-08-30-was-ist-das-fediverse_plastic-bomb/</guid>
+      <guid>http://localhost:1313/posts/2025-08-30-was-ist-das-fediverse_plastic-bomb/</guid>
       <description>&lt;p&gt;This article is only available in German, sorry.&lt;br&gt;
 Dieser Artikel erschien in einer gekürzten Version in der &lt;a href=&#34;https://plastic-bomb.eu&#34;&gt;Plastic Bomb&lt;/a&gt; #131 02/2025.&lt;br&gt;
 Dies ist die komplette Version. Die Userzahlen der Server sind alle vom Januar 2025.
-&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/blog/img/plasbo_small.jpg&#34;
+&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/img/plasbo_small.jpg&#34;
     alt=&#34;Foto der Plastic Bomb Ausgabe 131&#34; width=&#34;600&#34;&gt;&lt;figcaption&gt;
       &lt;p&gt;Foto der Plastic Bomb Ausgabe 131&lt;/p&gt;
     &lt;/figcaption&gt;
@@ -83,43 +131,12 @@ Viele von euch werden sich schon oft überlegt haben, dass es eigentlich nicht g
     </item>
     
     <item>
-      <title>Use many different Git accounts automatically</title>
-      <link>http://localhost:1313/blog/posts/2025-07-18-use-many-different-git-accounts-automatically/</link>
-      <pubDate>Fri, 18 Jul 2025 00:00:00 +0000</pubDate>
-      
-      
-      <guid>http://localhost:1313/blog/posts/2025-07-18-use-many-different-git-accounts-automatically/</guid>
-      <description>&lt;h2 id=&#34;preparing-the-folder-structure-for-using-new-setup&#34;&gt;Preparing the folder structure for using new setup&lt;/h2&gt;
-&lt;p&gt;At the moment I have different git accounts.&lt;br&gt;
-I have one for Github (work &amp;amp; private), Gitlab and two accounts for Codeberg (private and a even more private one).&lt;br&gt;
-To get this running I had to prepare my folders a little bit. before I only had everything in two folders, private and work, but it all used the same GitHub account.&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;/home/joergi/dev/projects/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─ privat/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  ├─ codeberg/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  ├─ private/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  │  ├─ project1/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  │  ├─ project2/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  ├─ more-private/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  │  ├─ projectA/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  │  ├─ projectB/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  ├─ gitlab/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  ├─ projectGL1/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  ├─ projectGL2/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  ├─ github/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  ├─ projectPrivatGH1/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  │  ├─ projectPrivatGH2/
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;├─ work
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  ├─ github
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;When I only used Github, my &lt;code&gt;.gitconfig&lt;/code&gt; looked like this:&lt;/p&gt;</description>
-    </item>
-    
-    <item>
       <title>Plastic Bomb - Was ist das Fediverse?</title>
-      <link>http://localhost:1313/blog/posts/2025-06-20-plastic-bomb-was-ist-dsa-fediverse/</link>
+      <link>http://localhost:1313/posts/2025-06-20-plastic-bomb-was-ist-dsa-fediverse/</link>
       <pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2025-06-20-plastic-bomb-was-ist-dsa-fediverse/</guid>
+      <guid>http://localhost:1313/posts/2025-06-20-plastic-bomb-was-ist-dsa-fediverse/</guid>
       <description>&lt;h2 id=&#34;plastic-bomb---was-ist-das-fediverse-131-22025&#34;&gt;Plastic Bomb - Was ist das Fediverse? #131 2/2025&amp;quot;&lt;/h2&gt;
 &lt;p&gt;The Plastic bomb is a German punk magazine, which is published every three months, with a circulation of 8000 copies. &lt;br&gt;
 Those who know me for a long time, know I&amp;rsquo;m coming not only from a nerd world - but also from the music world. Punk especially!  &lt;br&gt;
@@ -129,27 +146,27 @@ As the Punk music is always into DIY (do it yourself) and anti-corporate, I thou
     
     <item>
       <title>Java aktuell - Automatic dependency updates with GitHub Actions and Dependabot</title>
-      <link>http://localhost:1313/blog/posts/2025-03-14-java-aktuell-automatic-dependency-updates-with-dependabot/</link>
+      <link>http://localhost:1313/posts/2025-03-14-java-aktuell-automatic-dependency-updates-with-dependabot/</link>
       <pubDate>Fri, 14 Mar 2025 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2025-03-14-java-aktuell-automatic-dependency-updates-with-dependabot/</guid>
+      <guid>http://localhost:1313/posts/2025-03-14-java-aktuell-automatic-dependency-updates-with-dependabot/</guid>
       <description>&lt;h2 id=&#34;java-aktuell---article-automatische-dependency-updates-mit-github-actions-und-dependabot&#34;&gt;Java aktuell - Article &amp;ldquo;Automatische Dependency-Updates mit GitHub Actions und Dependabot&amp;rdquo;&lt;/h2&gt;
 &lt;p&gt;My first ever published article was published in the Java aktuell 3/24 (topic: Tools).&lt;br&gt;
 It&amp;rsquo;s about &amp;ldquo;Automatische Dependency-Updates mit GitHub Actions und Dependabot&amp;rdquo; (automatic dependency updates with Github Actions and Dependabot).&lt;br&gt;
 It&amp;rsquo;s all in German, if you don&amp;rsquo;t mind:&lt;br&gt;
-&lt;img src=&#34;http://localhost:1313/blog/img/javaaktuell_3_2024_1_small.jpg&#34; alt=&#34;Alt text&#34; title=&#34;cover java aktuell&#34;&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/blog/img/javaaktuell_3_2024_2_small.jpg&#34; alt=&#34;Alt text&#34; title=&#34;cover java aktuell&#34;&gt;&lt;/p&gt;
+&lt;img src=&#34;http://localhost:1313/img/javaaktuell_3_2024_1_small.jpg&#34; alt=&#34;Alt text&#34; title=&#34;cover java aktuell&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/javaaktuell_3_2024_2_small.jpg&#34; alt=&#34;Alt text&#34; title=&#34;cover java aktuell&#34;&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://meine.doag.org/zeitschriften/id.214.java-aktuell-3-24-tools/&#34;&gt;The complete magazine can be downloaded for free on the website&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Add new Tasmota device to Home Assistant with MQTT</title>
-      <link>http://localhost:1313/blog/posts/2024-04-11-add-new-tasmota-device-to-home-assistant/</link>
+      <link>http://localhost:1313/posts/2024-04-11-add-new-tasmota-device-to-home-assistant/</link>
       <pubDate>Thu, 11 Apr 2024 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2024-04-11-add-new-tasmota-device-to-home-assistant/</guid>
+      <guid>http://localhost:1313/posts/2024-04-11-add-new-tasmota-device-to-home-assistant/</guid>
       <description>&lt;h2 id=&#34;pre-requirements&#34;&gt;Pre-Requirements&lt;/h2&gt;
 &lt;p&gt;To add a new Tasmota device to the Home Assistant (HA), I assume that:&lt;/p&gt;
 &lt;ul&gt;
@@ -166,11 +183,11 @@ It&amp;rsquo;s all in German, if you don&amp;rsquo;t mind:&lt;br&gt;
     
     <item>
       <title>Privacy friendly online alternatives</title>
-      <link>http://localhost:1313/blog/posts/2023-09-01-privacy-friendly-online-alternatives/</link>
+      <link>http://localhost:1313/posts/2023-09-01-privacy-friendly-online-alternatives/</link>
       <pubDate>Fri, 01 Sep 2023 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2023-09-01-privacy-friendly-online-alternatives/</guid>
+      <guid>http://localhost:1313/posts/2023-09-01-privacy-friendly-online-alternatives/</guid>
       <description>&lt;p&gt;Please let me know, if you have some good alternatives&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -196,11 +213,11 @@ It&amp;rsquo;s all in German, if you don&amp;rsquo;t mind:&lt;br&gt;
     
     <item>
       <title>GISCUS - You can now add comments to my blog</title>
-      <link>http://localhost:1313/blog/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</link>
+      <link>http://localhost:1313/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</link>
       <pubDate>Tue, 21 Mar 2023 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</guid>
+      <guid>http://localhost:1313/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</guid>
       <description>&lt;p&gt;When I was researching some stuff for a blog post about Github Actions, I &lt;a href=&#34;https://github.com/nicolasiensen/nicolasiensen.github.io/blob/master/_config.yml&#34;&gt;stumbled over the blog &lt;/a&gt; from Github user &lt;a href=&#34;https://github.com/nicolasiensen&#34;&gt;@nicolasiensen&lt;/a&gt;.&lt;br&gt;
 When I read the post, I saw that people were able to add comments with being logged into Github.&lt;br&gt;
 Something like this I have seen a long time ago, but this was so complicated, I just ignored it.&lt;/p&gt;
@@ -211,11 +228,11 @@ And the best is:&lt;/p&gt;</description>
     
     <item>
       <title>Docker cheat sheet</title>
-      <link>http://localhost:1313/blog/posts/2023-01-26-docker-cheat-sheet/</link>
+      <link>http://localhost:1313/posts/2023-01-26-docker-cheat-sheet/</link>
       <pubDate>Wed, 25 Jan 2023 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2023-01-26-docker-cheat-sheet/</guid>
+      <guid>http://localhost:1313/posts/2023-01-26-docker-cheat-sheet/</guid>
       <description>&lt;ul&gt;
 &lt;li&gt;Stop all containers - &lt;code&gt;docker stop $(docker ps -a -q)&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;Debug into running container - &lt;code&gt;docker exec -it container_name /bin/bash&lt;/code&gt;&lt;/li&gt;
@@ -223,18 +240,19 @@ And the best is:&lt;/p&gt;</description>
 &lt;li&gt;Remove all docker dontainers - &lt;code&gt;docker rm -f $(docker ps -a -q)&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;remove all images you need to download everything again) - &lt;code&gt;docker rmi -f $(docker images -q)&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;delete all docker network bridges - &lt;code&gt;docker network prune&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;delete everything - &lt;code&gt;docker system prune&lt;/code&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
     
     <item>
       <title>Install patch for Thinkpad Trackpoint Keyboard II</title>
-      <link>http://localhost:1313/blog/posts/2022-10-14-install-patch-for-thinkpad-trackpoint-keyboard-ii/</link>
+      <link>http://localhost:1313/posts/2022-10-14-install-patch-for-thinkpad-trackpoint-keyboard-ii/</link>
       <pubDate>Fri, 14 Oct 2022 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2022-10-14-install-patch-for-thinkpad-trackpoint-keyboard-ii/</guid>
+      <guid>http://localhost:1313/posts/2022-10-14-install-patch-for-thinkpad-trackpoint-keyboard-ii/</guid>
       <description>&lt;h2 id=&#34;new-thinkpad-trackpoint-keyboard-ii&#34;&gt;New Thinkpad Trackpoint Keyboard II&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/blog/img/trackpoint-keyboard.jpg&#34; alt=&#34;Alt text&#34; title=&#34;trackpoint of thinkpad keypad&#34;&gt; &lt;br&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/trackpoint-keyboard.jpg&#34; alt=&#34;Alt text&#34; title=&#34;trackpoint of thinkpad keypad&#34;&gt; &lt;br&gt;
 (i maybe should have cleaned it, before the picture&amp;hellip;)&lt;/p&gt;
 &lt;p&gt;I got my first Thinkpad Trackpoint keyboard as a farwell gift from a company I worked for (thanks &amp;lt;3 ).&lt;br&gt;
 I don&amp;rsquo;t use any mouse, I just use the red &amp;ldquo;joystick&amp;rdquo; (called trackpoint) to navigate. For users which aren&amp;rsquo;t used to it, it&amp;rsquo;s a horror if they have to use my keyboard. But if you are used to it, you don&amp;rsquo;t wanna work without it anymore.&lt;br&gt;
@@ -244,14 +262,14 @@ This is a newer version, which is running without a cable but wirelesse with an 
     
     <item>
       <title>Building a raspberry pi streaming cam</title>
-      <link>http://localhost:1313/blog/posts/2021-07-23-building-a-raspberry-pi-streaming-cam/</link>
+      <link>http://localhost:1313/posts/2021-07-23-building-a-raspberry-pi-streaming-cam/</link>
       <pubDate>Fri, 23 Jul 2021 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2021-07-23-building-a-raspberry-pi-streaming-cam/</guid>
+      <guid>http://localhost:1313/posts/2021-07-23-building-a-raspberry-pi-streaming-cam/</guid>
       <description>&lt;h1 id=&#34;the-setup&#34;&gt;the setup&lt;/h1&gt;
 &lt;p&gt;This is how my setup looks like:
-&lt;img src=&#34;http://localhost:1313/blog/img/raspi-webcam-setup.jpg&#34; alt=&#34;Alt text&#34; title=&#34;complete technical setup&#34;&gt;&lt;/p&gt;
+&lt;img src=&#34;http://localhost:1313/img/raspi-webcam-setup.jpg&#34; alt=&#34;Alt text&#34; title=&#34;complete technical setup&#34;&gt;&lt;/p&gt;
 &lt;p&gt;as webcam I use a Waveshare 10300 RPi Camera (E)&lt;br&gt;
 (bought it &lt;a href=&#34;https://www.welectron.com/Waveshare-10300-RPi-Camera-E&#34;&gt;here&lt;/a&gt;, unpaid advertisement)&lt;/p&gt;
 &lt;h1 id=&#34;install-raspberry-pi-image&#34;&gt;Install raspberry pi image&lt;/h1&gt;
@@ -263,11 +281,11 @@ So I installed it the classic way:&lt;/p&gt;</description>
     
     <item>
       <title>Pushing container to Docker hub</title>
-      <link>http://localhost:1313/blog/posts/2020-10-04-pushing-container-to-dockerhub/</link>
+      <link>http://localhost:1313/posts/2020-10-04-pushing-container-to-dockerhub/</link>
       <pubDate>Sun, 04 Oct 2020 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2020-10-04-pushing-container-to-dockerhub/</guid>
+      <guid>http://localhost:1313/posts/2020-10-04-pushing-container-to-dockerhub/</guid>
       <description>&lt;p&gt;First build an docker container and run it afterwards so you see it with &lt;code&gt;docker ps -a&lt;/code&gt;
 As an example, I use the container for the &lt;a href=&#34;https://github.com/joergi/MagPiDownloader&#34;&gt;MagpiDownloader&lt;/a&gt;&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;docker build -f Dockerfile . -t mag-pi-downloader
@@ -281,11 +299,11 @@ As an example, I use the container for the &lt;a href=&#34;https://github.com/jo
     
     <item>
       <title>Exclude one element from Lombok model-wide setter and getter</title>
-      <link>http://localhost:1313/blog/posts/2020-06-07-exclude-one-element-from-lombok-modelwide-setter-and-getter/</link>
+      <link>http://localhost:1313/posts/2020-06-07-exclude-one-element-from-lombok-modelwide-setter-and-getter/</link>
       <pubDate>Sun, 07 Jun 2020 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2020-06-07-exclude-one-element-from-lombok-modelwide-setter-and-getter/</guid>
+      <guid>http://localhost:1313/posts/2020-06-07-exclude-one-element-from-lombok-modelwide-setter-and-getter/</guid>
       <description>&lt;p&gt;Lets say you have a User model with &lt;a href=&#34;https://projectlombok.org/&#34;&gt;Lombok&lt;/a&gt; modelwide &lt;a href=&#34;https://projectlombok.org/api/lombok/Getter.html&#34;&gt;@Getter&lt;/a&gt; and &lt;a href=&#34;https://projectlombok.org/api/lombok/Setter.html&#34;&gt;@Setter&lt;/a&gt;:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;@Getter&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;@Setter&lt;/span&gt;
@@ -322,11 +340,11 @@ Normally the id is set by the DB, so it makes no sense to set it.&lt;/p&gt;
     
     <item>
       <title>My Firefox Extensions</title>
-      <link>http://localhost:1313/blog/posts/2020-04-29-my-firefox-extensions/</link>
+      <link>http://localhost:1313/posts/2020-04-29-my-firefox-extensions/</link>
       <pubDate>Wed, 29 Apr 2020 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2020-04-29-my-firefox-extensions/</guid>
+      <guid>http://localhost:1313/posts/2020-04-29-my-firefox-extensions/</guid>
       <description>&lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;a href=&#34;https://github.com/mozilla/contain-facebook&#34;&gt;Facebook Container&lt;/a&gt; from &lt;a href=&#34;https://www.mozilla.org/&#34;&gt;Mozilla&lt;/a&gt; &lt;br&gt;
@@ -343,11 +361,11 @@ so join the dark side for a nicer reading&lt;/p&gt;
     
     <item>
       <title>How to play The Curse of Monkey Island on Linux</title>
-      <link>http://localhost:1313/blog/posts/2020-04-14-how-to-play-the-curse-of-monkey-island-on-linux/</link>
+      <link>http://localhost:1313/posts/2020-04-14-how-to-play-the-curse-of-monkey-island-on-linux/</link>
       <pubDate>Tue, 14 Apr 2020 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2020-04-14-how-to-play-the-curse-of-monkey-island-on-linux/</guid>
+      <guid>http://localhost:1313/posts/2020-04-14-how-to-play-the-curse-of-monkey-island-on-linux/</guid>
       <description>&lt;p&gt;As I was always a LucasArts fan in the 90ties, I wanted to use my &amp;ldquo;free time&amp;rdquo; (thanks to the Corona lockdown) for playing this old classics.&lt;/p&gt;
 &lt;p&gt;I bought Monkey Island 1 + 2 on Steam - with the Proton helper, it starts all easy, out of the box.&lt;/p&gt;
 &lt;p&gt;Monkey Island 3 and 4 I was buying at Gog (it was cheaper) - no help here to get it running for Linux. (it will still run from Steam out of the box, afaik)&lt;/p&gt;</description>
@@ -355,35 +373,35 @@ so join the dark side for a nicer reading&lt;/p&gt;
     
     <item>
       <title>How to mount an encrypted volume from a live ISO</title>
-      <link>http://localhost:1313/blog/posts/2020-04-10-how-to-mount-an-encrypted-volume-from-a-live-iso/</link>
+      <link>http://localhost:1313/posts/2020-04-10-how-to-mount-an-encrypted-volume-from-a-live-iso/</link>
       <pubDate>Fri, 10 Apr 2020 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2020-04-10-how-to-mount-an-encrypted-volume-from-a-live-iso/</guid>
+      <guid>http://localhost:1313/posts/2020-04-10-how-to-mount-an-encrypted-volume-from-a-live-iso/</guid>
       <description>&lt;p&gt;If you destroyed somehow your Linux system, which has an encrypted volume, and you want to log into this, but booting is not working, boot from a live ISO, and type:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;lsblk -f
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;you will see &lt;code&gt;sda1&lt;/code&gt; oder &lt;code&gt;sdb1&lt;/code&gt; as your encrypted system
-&lt;img src=&#34;http://localhost:1313/blog/img/encrypted.png&#34; alt=&#34;Alt text&#34; title=&#34;encrypted&#34;&gt;&lt;/p&gt;
+&lt;img src=&#34;http://localhost:1313/img/encrypted.png&#34; alt=&#34;Alt text&#34; title=&#34;encrypted&#34;&gt;&lt;/p&gt;
 &lt;p&gt;this decrypt it and mount it (for example sda1)&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo cryptsetup luksOpen /dev/sda1 crypted_sda1
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Enter passphrase &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; /dev/sda1:
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;after entering the passphrase you can see that this is now decrypted
-&lt;img src=&#34;http://localhost:1313/blog/img/decrypted.png&#34; alt=&#34;Alt text&#34; title=&#34;decrypted&#34;&gt;&lt;/p&gt;</description>
+&lt;img src=&#34;http://localhost:1313/img/decrypted.png&#34; alt=&#34;Alt text&#34; title=&#34;decrypted&#34;&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Getting a verified user on Github</title>
-      <link>http://localhost:1313/blog/posts/2020-03-27-getting-a-verified-user-on-github/</link>
+      <link>http://localhost:1313/posts/2020-03-27-getting-a-verified-user-on-github/</link>
       <pubDate>Fri, 27 Mar 2020 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2020-03-27-getting-a-verified-user-on-github/</guid>
+      <guid>http://localhost:1313/posts/2020-03-27-getting-a-verified-user-on-github/</guid>
       <description>&lt;p&gt;When you create a new file directly on Github and push it to your branch, you will see in the commit, that this was done by an verified user.
-&lt;img src=&#34;http://localhost:1313/blog/img/github1-2.png&#34; alt=&#34;Alt text&#34; title=&#34;Github showing verified user&#34;&gt;&lt;/p&gt;
+&lt;img src=&#34;http://localhost:1313/img/github1-2.png&#34; alt=&#34;Alt text&#34; title=&#34;Github showing verified user&#34;&gt;&lt;/p&gt;
 &lt;p&gt;If you push it from your command line, it normally looks like this:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;http://localhost:1313/blog/img/github2.png&#34; alt=&#34;Alt text&#34; title=&#34;github 2&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/github2.png&#34; alt=&#34;Alt text&#34; title=&#34;github 2&#34;&gt;&lt;/p&gt;
 &lt;p&gt;P.S. if you followed the tutorial, and something went wrong, it will look like this:&lt;br&gt;
-&lt;img src=&#34;http://localhost:1313/blog/img/github3_fail.png&#34; alt=&#34;Alt text&#34; title=&#34;github showing unverified commit&#34;&gt;&lt;/p&gt;
+&lt;img src=&#34;http://localhost:1313/img/github3_fail.png&#34; alt=&#34;Alt text&#34; title=&#34;github showing unverified commit&#34;&gt;&lt;/p&gt;
 &lt;p&gt;But let&amp;rsquo;s start from the beginning! &lt;br&gt;
 First of all:
 Github gives you a great Readme for this, that&amp;rsquo;s why I link it here were needed.&lt;/p&gt;</description>
@@ -391,11 +409,11 @@ Github gives you a great Readme for this, that&amp;rsquo;s why I link it here we
     
     <item>
       <title>Using MongoRepository with more than one sorting with Spring Boot</title>
-      <link>http://localhost:1313/blog/posts/2019-09-09-using-mongorepository-with-more-than-one-sorting-with-spring/</link>
+      <link>http://localhost:1313/posts/2019-09-09-using-mongorepository-with-more-than-one-sorting-with-spring/</link>
       <pubDate>Mon, 09 Sep 2019 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2019-09-09-using-mongorepository-with-more-than-one-sorting-with-spring/</guid>
+      <guid>http://localhost:1313/posts/2019-09-09-using-mongorepository-with-more-than-one-sorting-with-spring/</guid>
       <description>&lt;p&gt;Sometimes you need a List of the Database to be sorted by more than one column.&lt;/p&gt;
 &lt;p&gt;If you connect to your database with the &lt;code&gt;org.springframework.data.mongodb.repository.MongoRepository&lt;/code&gt; you can only give &lt;code&gt;org.springframework.data.domain.Sort&lt;/code&gt; to a search method.&lt;/p&gt;
 &lt;p&gt;This is how the Repository class looks like:&lt;/p&gt;
@@ -409,24 +427,24 @@ so to add the order do in th calling class something like:&lt;/p&gt;</descriptio
     
     <item>
       <title>Deutsche Bahn,Docker and Wifi in an ICE and VPN problems</title>
-      <link>http://localhost:1313/blog/posts/2019-09-06-deutsche-bahn-docker-and-wifi-in-a-ice-and-vpn-problems/</link>
+      <link>http://localhost:1313/posts/2019-09-06-deutsche-bahn-docker-and-wifi-in-a-ice-and-vpn-problems/</link>
       <pubDate>Fri, 06 Sep 2019 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2019-09-06-deutsche-bahn-docker-and-wifi-in-a-ice-and-vpn-problems/</guid>
+      <guid>http://localhost:1313/posts/2019-09-06-deutsche-bahn-docker-and-wifi-in-a-ice-and-vpn-problems/</guid>
       <description>&lt;p&gt;The Deutsche Bahn is providing free wifi for some years now.
 It works for most of the people pretty well, but if you are a developer you could have some issues. I was suffering a lot with this, this is why I&amp;rsquo;m posting it, to help some of you&lt;/p&gt;
 &lt;p&gt;As you can see, the WiFi is running on the &lt;code&gt;IP 172.18.xxx&lt;/code&gt;
-&lt;img src=&#34;http://localhost:1313/blog/img/wp_wifi_on_ice.png&#34; alt=&#34;Alt text&#34; title=&#34;screenshot of networkmanager, where it&#39;s connected to Wifi on ICE&#34;&gt;&lt;/p&gt;</description>
+&lt;img src=&#34;http://localhost:1313/img/wp_wifi_on_ice.png&#34; alt=&#34;Alt text&#34; title=&#34;screenshot of networkmanager, where it&#39;s connected to Wifi on ICE&#34;&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Using Docker as non-root</title>
-      <link>http://localhost:1313/blog/posts/2017-10-17-using-docker-as-non-root/</link>
+      <link>http://localhost:1313/posts/2017-10-17-using-docker-as-non-root/</link>
       <pubDate>Tue, 17 Oct 2017 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2017-10-17-using-docker-as-non-root/</guid>
+      <guid>http://localhost:1313/posts/2017-10-17-using-docker-as-non-root/</guid>
       <description>&lt;p&gt;[UPDATE 2020-04-21] as mentioned in this &lt;a href=&#34;https://askubuntu.com/a/477554/80388&#34;&gt;post&lt;/a&gt; it&amp;rsquo;s not needed anymore:&lt;/p&gt;
 &lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Good news: the new docker (version 19.03 (currently experimental)) will be able to run rootless negating the problems that can occur using a root user. No more messing with elevated permissions, root and anything that might open up your machine when you did not want to.
 &lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Normally you need to run docker as root:&lt;/p&gt;
@@ -437,11 +455,11 @@ But before you do this, read the warning in this &lt;a href=&#34;https://askubun
     
     <item>
       <title>Berlin – where to go</title>
-      <link>http://localhost:1313/blog/posts/2017-04-09-berlin-where-to-go/</link>
+      <link>http://localhost:1313/posts/2017-04-09-berlin-where-to-go/</link>
       <pubDate>Sun, 09 Apr 2017 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2017-04-09-berlin-where-to-go/</guid>
+      <guid>http://localhost:1313/posts/2017-04-09-berlin-where-to-go/</guid>
       <description>&lt;p&gt;Berlin has so many cool bars and restaurants to offer&amp;hellip;
 I&amp;rsquo;m many times asked: what should we do? And no, I don&amp;rsquo;t want to write always the same stuff again, so I was thinking of making this list!&lt;/p&gt;
 &lt;p&gt;Vegan food
@@ -472,11 +490,11 @@ Download the &lt;a href=&#34;https://play.google.com/store/apps/details?id=org.b
     
     <item>
       <title>mySQL workbench can&#39;t connect via ssh tunnel</title>
-      <link>http://localhost:1313/blog/posts/2017-02-20-mysql-workbench-cant-connect-via-ssh-tunnel/</link>
+      <link>http://localhost:1313/posts/2017-02-20-mysql-workbench-cant-connect-via-ssh-tunnel/</link>
       <pubDate>Mon, 20 Feb 2017 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2017-02-20-mysql-workbench-cant-connect-via-ssh-tunnel/</guid>
+      <guid>http://localhost:1313/posts/2017-02-20-mysql-workbench-cant-connect-via-ssh-tunnel/</guid>
       <description>&lt;p&gt;If you can&amp;rsquo;t connect with your mysql-workbench to a database via ssh have a look at your logfile:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;tail -f -n &lt;span style=&#34;color:#ae81ff&#34;&gt;100&lt;/span&gt; ~/.mysql/workbench/log/wb.log
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;and you will see this error:&lt;/p&gt;
@@ -495,11 +513,11 @@ Download the &lt;a href=&#34;https://play.google.com/store/apps/details?id=org.b
     
     <item>
       <title>install node.js from binaries</title>
-      <link>http://localhost:1313/blog/posts/2017-01-31-install-node-from-binaries/</link>
+      <link>http://localhost:1313/posts/2017-01-31-install-node-from-binaries/</link>
       <pubDate>Tue, 31 Jan 2017 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2017-01-31-install-node-from-binaries/</guid>
+      <guid>http://localhost:1313/posts/2017-01-31-install-node-from-binaries/</guid>
       <description>&lt;p&gt;Source: &lt;a href=&#34;http://www.thegeekstuff.com/2015/10/install-nodejs-npm-linux/&#34;&gt;http://www.thegeekstuff.com/2015/10/install-nodejs-npm-linux/&lt;/a&gt;&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;wget https://nodejs.org/dist/v7.4.0/node-v7.4.0-linux-x64.tar.gz
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd /usr/local
@@ -511,11 +529,11 @@ Download the &lt;a href=&#34;https://play.google.com/store/apps/details?id=org.b
     
     <item>
       <title>Sync folders in Vagrant but exclude some folders from syncing</title>
-      <link>http://localhost:1313/blog/posts/2017-01-19-sync-folders-in-vagrant-but-exclude-some-folders-from-syncing/</link>
+      <link>http://localhost:1313/posts/2017-01-19-sync-folders-in-vagrant-but-exclude-some-folders-from-syncing/</link>
       <pubDate>Thu, 19 Jan 2017 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2017-01-19-sync-folders-in-vagrant-but-exclude-some-folders-from-syncing/</guid>
+      <guid>http://localhost:1313/posts/2017-01-19-sync-folders-in-vagrant-but-exclude-some-folders-from-syncing/</guid>
       <description>&lt;p&gt;Maybe you know this:  &lt;br&gt;
 you have a huge Java project, maybe the project itself is a sum of many (not even so small) Java projects.  &lt;br&gt;
 For sharing the complete setting with other developers you normally use a &lt;a href=&#34;https://www.vagrantup.com&#34;&gt;Vagrant box&lt;/a&gt; to make it easy. &lt;br&gt;
@@ -530,26 +548,26 @@ But with syncing all target folders, it needs between 7-10 minutes to start the 
     
     <item>
       <title>Using XIOAMI gamepad with Linux</title>
-      <link>http://localhost:1313/blog/posts/2016-01-14-using-xioami-gamepad-with-linux/</link>
+      <link>http://localhost:1313/posts/2016-01-14-using-xioami-gamepad-with-linux/</link>
       <pubDate>Thu, 14 Jan 2016 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2016-01-14-using-xioami-gamepad-with-linux/</guid>
+      <guid>http://localhost:1313/posts/2016-01-14-using-xioami-gamepad-with-linux/</guid>
       <description>&lt;p&gt;&lt;img src=&#34;https://web.archive.org/web/20221014114121if_/https://xiaomi-mi.com/uploads/CatalogueImage/2_13621_1429630637.jpg&#34; alt=&#34;Alt text&#34; title=&#34;XIAOMI Gamepad 2&#34;&gt;&lt;/p&gt;
 &lt;p&gt;I have the XIAOMI gamepad, a cheap gamepad which looks like the classical XBOX gamepad.
 When I used it first with my Fire TV Stick, it worked like a charm. I wanted to try it with my Linux and with Steam.&lt;/p&gt;
 &lt;p&gt;When i used it in a game it was totally uncalibrated. Pressing the joystick to the top position had no effect at all on my game character.
-&lt;img src=&#34;http://localhost:1313/blog/img/xiaomi-jscalib.png&#34; alt=&#34;Alt text&#34; title=&#34;screenshot form jstest-gtk&#34;&gt;
+&lt;img src=&#34;http://localhost:1313/img/xiaomi-jscalib.png&#34; alt=&#34;Alt text&#34; title=&#34;screenshot form jstest-gtk&#34;&gt;
 So, i had to calibrate with a small programm, which I install on the shell with:&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>How to push files from your PC to Amazon Fire TV</title>
-      <link>http://localhost:1313/blog/posts/2015-11-28-how-to-push-files-from-your-pc-to-amazon-fire-tv-aftv/</link>
+      <link>http://localhost:1313/posts/2015-11-28-how-to-push-files-from-your-pc-to-amazon-fire-tv-aftv/</link>
       <pubDate>Sat, 28 Nov 2015 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2015-11-28-how-to-push-files-from-your-pc-to-amazon-fire-tv-aftv/</guid>
+      <guid>http://localhost:1313/posts/2015-11-28-how-to-push-files-from-your-pc-to-amazon-fire-tv-aftv/</guid>
       <description>&lt;p&gt;The easiest way to do it:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;settings –&amp;gt; system –&amp;gt; Developer Option&lt;/li&gt;
@@ -562,43 +580,35 @@ So, i had to calibrate with a small programm, which I install on the shell with:
     
     <item>
       <title>Being able to develop on an unknown phone on a Linux computer</title>
-      <link>http://localhost:1313/blog/posts/2015-11-14-being-able-to-develop-on-an-unknow-phone-on-a-linux-computer/</link>
+      <link>http://localhost:1313/posts/2015-11-14-being-able-to-develop-on-an-unknow-phone-on-a-linux-computer/</link>
       <pubDate>Sat, 14 Nov 2015 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2015-11-14-being-able-to-develop-on-an-unknow-phone-on-a-linux-computer/</guid>
+      <guid>http://localhost:1313/posts/2015-11-14-being-able-to-develop-on-an-unknow-phone-on-a-linux-computer/</guid>
       <description>&lt;p&gt;When i tried to deploy a &lt;code&gt;Hello World&lt;/code&gt; app from my Linux notebook to my &lt;code&gt;THL 5000&lt;/code&gt; notebook i got this result:
-&lt;img src=&#34;http://localhost:1313/blog/img/android-dev.png&#34; alt=&#34;Alt text&#34; title=&#34;showing that the phone has only API level 1&#34;&gt;&lt;/p&gt;
+&lt;img src=&#34;http://localhost:1313/img/android-dev.png&#34; alt=&#34;Alt text&#34; title=&#34;showing that the phone has only API level 1&#34;&gt;&lt;/p&gt;
 &lt;p&gt;So, my phone has API level 1, nice - NOT!&lt;/p&gt;
 &lt;p&gt;Searching my ass off, I could nowhere find the device id for this phone&amp;hellip; So &lt;a href=&#34;https://chaos.social/@tbsprs&#34;&gt;Tobi&lt;/a&gt; told me: Brute-Force is the way to go and what should I say: it worked!&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Barcelona-tips</title>
-      <link>http://localhost:1313/blog/posts/2015-09-09-barcelona-tips/</link>
+      <link>http://localhost:1313/posts/2015-09-09-barcelona-tips/</link>
       <pubDate>Wed, 09 Sep 2015 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2015-09-09-barcelona-tips/</guid>
+      <guid>http://localhost:1313/posts/2015-09-09-barcelona-tips/</guid>
       <description>&lt;p&gt;Because I was living in 2011 for 3 month in my favourite city Barcelona, I am asked so many times for Barcelona Tips&amp;hellip; &lt;br&gt;
-So here we go:&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Concerts&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Always have a look at &lt;a href=&#34;https://barcelonahardcore.mforos.com/457647-conciertos/&#34;&gt;THIS FORUM&lt;/a&gt;, it&amp;rsquo;s in catalan, but you can get the informations out of the postings and use your favorite translate website, it will help you too! Best online information for squat shows (but let me tell you: they start really really late&amp;hellip; )&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://estraperlo.club/&#34;&gt;Estraperlo Club del Ritme&lt;/a&gt;, Club in Badalona (so it&amp;rsquo;s little bit outside of BCN) where you can watch many cool Bands (I saw Dickies, Dwarves and many more there), Isidre Nonell 9, Badalona, (Metro: L2 Badalona Pompeu Fabra, and walking, there is also some Bus stops, have a look online for more information)
-P.S. Badalona has a perfect beach - so go there during the day, swim drink some beer and get than to the concert&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.salarazzmatazz.com&#34;&gt;Sala Razzmatazz&lt;/a&gt;, Big concert location, Pamplona 88, 1er piso, 08018, Barcelona, (Metro: L1 Marina or L4 Bogatell)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Bars&lt;/strong&gt;&lt;/p&gt;</description>
+So here we go:&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Which Linux Version is running</title>
-      <link>http://localhost:1313/blog/posts/2015-08-24-which-linux-version-is-running/</link>
+      <link>http://localhost:1313/posts/2015-08-24-which-linux-version-is-running/</link>
       <pubDate>Mon, 24 Aug 2015 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2015-08-24-which-linux-version-is-running/</guid>
+      <guid>http://localhost:1313/posts/2015-08-24-which-linux-version-is-running/</guid>
       <description>&lt;p&gt;Sometimes you need to know, which Linux distro you are running, and especially, which version:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;lsb_release -a
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The answer will look like:&lt;/p&gt;
@@ -612,32 +622,32 @@ P.S. Badalona has a perfect beach - so go there during the day, swim drink some 
     
     <item>
       <title>No HDD space left for ubuntu update, make some space at /boot </title>
-      <link>http://localhost:1313/blog/posts/2015-05-20-no-hdd-space-left-for-ubuntu-update-make-some-space-at-boot/</link>
+      <link>http://localhost:1313/posts/2015-05-20-no-hdd-space-left-for-ubuntu-update-make-some-space-at-boot/</link>
       <pubDate>Thu, 21 May 2015 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2015-05-20-no-hdd-space-left-for-ubuntu-update-make-some-space-at-boot/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/blog/img/no_hdd_space_left_full.png&#34; alt=&#34;Alt text&#34; title=&#34;your hd is full, make space in /boot&#34;&gt; &lt;br&gt;
+      <guid>http://localhost:1313/posts/2015-05-20-no-hdd-space-left-for-ubuntu-update-make-some-space-at-boot/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/no_hdd_space_left_full.png&#34; alt=&#34;Alt text&#34; title=&#34;your hd is full, make space in /boot&#34;&gt; &lt;br&gt;
 your hd is full, make space in /boot
 aaaa
 make a&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd /boot ls -la
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;so you see the &lt;span style=&#34;color:#e6db74&#34;&gt;`&lt;/span&gt;/boot&lt;span style=&#34;color:#e6db74&#34;&gt;`&lt;/span&gt; folder
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/blog/img/no_hdd_space_left_full_lsla.png&#34; alt=&#34;Alt text&#34; title=&#34;screenshot of the boot folder&#34;&gt;&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/no_hdd_space_left_full_lsla.png&#34; alt=&#34;Alt text&#34; title=&#34;screenshot of the boot folder&#34;&gt;&lt;/p&gt;
 &lt;p&gt;now delete the stuff you don&amp;rsquo;t need anymore:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo aptitude remove linux-image-3.13.0-49-generic
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt-get remove ...
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/blog/imgafter_deleting_linux_image.png&#34; alt=&#34;Alt text&#34; title=&#34;ls -la after deleting the linux kernel image&#34;&gt;  &lt;br&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/imgafter_deleting_linux_image.png&#34; alt=&#34;Alt text&#34; title=&#34;ls -la after deleting the linux kernel image&#34;&gt;  &lt;br&gt;
 (ls -la after deleting the linux kernel image)&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Finding the biggest folders</title>
-      <link>http://localhost:1313/blog/posts/2015-03-02-finding-the-biggest-folders/</link>
+      <link>http://localhost:1313/posts/2015-03-02-finding-the-biggest-folders/</link>
       <pubDate>Mon, 02 Mar 2015 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2015-03-02-finding-the-biggest-folders/</guid>
+      <guid>http://localhost:1313/posts/2015-03-02-finding-the-biggest-folders/</guid>
       <description>&lt;p&gt;If you have on a server a folder which is to big, and you want to know, which file is the reason for a problem, use &lt;code&gt;du&lt;/code&gt;&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;du -m | sort -n | tail -n &lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;for finding the 10 biggest folders. &lt;br&gt;
@@ -646,11 +656,11 @@ make a&lt;/p&gt;
     
     <item>
       <title>npm throws error /usr/bin/env: node: No such file or directory</title>
-      <link>http://localhost:1313/blog/posts/2014-05-09-npm-throws-error-usr_bin_env_node-no-such-file-or-directory/</link>
+      <link>http://localhost:1313/posts/2014-05-09-npm-throws-error-usr_bin_env_node-no-such-file-or-directory/</link>
       <pubDate>Fri, 09 May 2014 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2014-05-09-npm-throws-error-usr_bin_env_node-no-such-file-or-directory/</guid>
+      <guid>http://localhost:1313/posts/2014-05-09-npm-throws-error-usr_bin_env_node-no-such-file-or-directory/</guid>
       <description>&lt;p&gt;If the nodejs server was installed via the package manager, it is not in: &lt;br&gt;
 &lt;code&gt;/usr/bin/env/node&lt;/code&gt;,  &lt;br&gt;
 it is in:   &lt;br&gt;
@@ -662,11 +672,11 @@ it is in:   &lt;br&gt;
     
     <item>
       <title>Use 2 Skype accounts on Linux</title>
-      <link>http://localhost:1313/blog/posts/2014-03-30-use-2-skype-accounts-on-linux/</link>
+      <link>http://localhost:1313/posts/2014-03-30-use-2-skype-accounts-on-linux/</link>
       <pubDate>Sun, 30 Mar 2014 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2014-03-30-use-2-skype-accounts-on-linux/</guid>
+      <guid>http://localhost:1313/posts/2014-03-30-use-2-skype-accounts-on-linux/</guid>
       <description>&lt;p&gt;If you have more than one Skype account (to seperate private and business) and you want to use them simultaneous, you have to:&lt;/p&gt;
 &lt;p&gt;press ALT + F2&lt;/p&gt;
 &lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;enter: skype --secondary

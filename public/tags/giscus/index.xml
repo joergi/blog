@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Giscus on My digital brain</title>
-    <link>http://localhost:1313/blog/tags/giscus/</link>
+    <link>http://localhost:1313/tags/giscus/</link>
     <description>Recent content in Giscus on My digital brain</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 21 Mar 2023 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/blog/tags/giscus/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 21 Mar 2023 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/giscus/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>GISCUS - You can now add comments to my blog</title>
-      <link>http://localhost:1313/blog/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</link>
+      <link>http://localhost:1313/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</link>
       <pubDate>Tue, 21 Mar 2023 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</guid>
+      <guid>http://localhost:1313/posts/2023-03-21-giscus-you-can-comment-now-in-the-blog/</guid>
       <description>&lt;p&gt;When I was researching some stuff for a blog post about Github Actions, I &lt;a href=&#34;https://github.com/nicolasiensen/nicolasiensen.github.io/blob/master/_config.yml&#34;&gt;stumbled over the blog &lt;/a&gt; from Github user &lt;a href=&#34;https://github.com/nicolasiensen&#34;&gt;@nicolasiensen&lt;/a&gt;.&lt;br&gt;
 When I read the post, I saw that people were able to add comments with being logged into Github.&lt;br&gt;
 Something like this I have seen a long time ago, but this was so complicated, I just ignored it.&lt;/p&gt;

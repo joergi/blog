@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Registry on My digital brain</title>
-    <link>http://localhost:1313/blog/categories/registry/</link>
+    <link>http://localhost:1313/categories/registry/</link>
     <description>Recent content in Registry on My digital brain</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 04 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/blog/categories/registry/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 04 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/registry/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Pushing container to Docker hub</title>
-      <link>http://localhost:1313/blog/posts/2020-10-04-pushing-container-to-dockerhub/</link>
+      <link>http://localhost:1313/posts/2020-10-04-pushing-container-to-dockerhub/</link>
       <pubDate>Sun, 04 Oct 2020 00:00:00 +0000</pubDate>
       
       
-      <guid>http://localhost:1313/blog/posts/2020-10-04-pushing-container-to-dockerhub/</guid>
+      <guid>http://localhost:1313/posts/2020-10-04-pushing-container-to-dockerhub/</guid>
       <description>&lt;p&gt;First build an docker container and run it afterwards so you see it with &lt;code&gt;docker ps -a&lt;/code&gt;
 As an example, I use the container for the &lt;a href=&#34;https://github.com/joergi/MagPiDownloader&#34;&gt;MagpiDownloader&lt;/a&gt;&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;docker build -f Dockerfile . -t mag-pi-downloader
