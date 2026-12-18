@@ -10,4 +10,4 @@ It's all in German, so if you don't mind:
 ![auf dem cover (blauer hintergrund) sieht man einen stilisierten laptop umgeben von 10 java maskotchen und einer Tasse Kaffee mit Java logo](/img/java_aktuell_fediverse_02_2026.jpg)
 
 
-[At the moment you can download the article only with a subscription, it will be free on 14th of August](https://meine.doag.org/zeitschriften/id.232.java-aktuell-02-26/)
+[The complete magazine can be downloaded for free on the website](https://meine.doag.org/zeitschriften/id.232.java-aktuell-02-26/)
